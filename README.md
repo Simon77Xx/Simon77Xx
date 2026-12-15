@@ -1,21 +1,28 @@
-![Jiaxu Xie · Chongqing University · AI research and software](./chongqing.svg)
+![Jiaxu Xie · 重庆大学](./chongqing.svg)
 
-你好，我是 Jiaxu，目前在重庆大学读书。
+# 你好，我是 Jiaxu 👋
 
-## 我做的一些项目
+我在重庆大学读书，平时用 Python 做深度学习实验，课余也写点小工具和小游戏。
 
-**[DiT 不确定性估计](https://github.com/Simon77Xx/my-grafting-main)**　`Python`  
-在 DiT 上对比不同的不确定性估计方法。
+- 最近在做 [Muse Hand](https://github.com/Simon77Xx/Muse-Hand)，一个 Android 手机助手。
+- 如果你也想试试 iOS 或鸿蒙适配，欢迎来 [Issues](https://github.com/Simon77Xx/Muse-Hand/issues) 聊聊。
 
-**[Muse Hand](https://github.com/Simon77Xx/Muse-Hand)**　`Kotlin` `Android`  
-一个 Android 手机助手原型，可以帮忙查看面试邀请、填写草稿。
+## 👨‍💻 最近的项目
 
-**[MuSwitch](https://github.com/Simon77Xx/Music-Converter)**　`Electron` `TypeScript`  
-一个能转换音频格式、打包文件夹的桌宠。
+1. [Muse Hand](https://github.com/Simon77Xx/Muse-Hand) · Android 手机助手
+2. [Farm Ring](https://github.com/Simon77Xx/farm-ring-game) · 挪车收集果蔬的小游戏， [在线试玩](https://simon77xx.github.io/farm-ring-game/)
+3. [Paper Writing](https://github.com/Simon77Xx/paper-writing-skill) · 中英文论文写作 Skill
+4. [MuSwitch](https://github.com/Simon77Xx/Music-Converter) · 把音频拖到桌宠上就能转格式
+5. [简历投递助手](https://github.com/Simon77Xx/jianli-toudi-fuzhu) · 按岗位要求调整和编译 LaTeX 简历
+6. [DiT 不确定性估计](https://github.com/Simon77Xx/my-grafting-main) · 对比不同估计方法的实验代码
+7. [股海秘籍](https://github.com/Simon77Xx/AI-Assisted-Stock-Decision-Making-System) · 股票数据分析、策略回测和模拟交易
 
-**[Farm Ring](https://github.com/Simon77Xx/farm-ring-game)**　`Canvas 2D`  
-挪车收集果蔬的益智小游戏。[在线试玩](https://simon77xx.github.io/farm-ring-game/)
+## 🛠️ 语言和工具
 
----
+[![Python、TypeScript、Kotlin、React、Next.js、Tailwind CSS、Vite、Electron、FastAPI、LaTeX、Git、GitHub](https://skillicons.dev/icons?i=py,ts,kotlin,react,nextjs,tailwind,vite,electron,fastapi,latex,git,github&perline=6)](https://github.com/tandpfun/skill-icons)
 
-[论文写作 Skill](https://github.com/Simon77Xx/paper-writing-skill)　·　[LaTeX 简历助手](https://github.com/Simon77Xx/jianli-toudi-fuzhu)　·　[全部仓库 ↗](https://github.com/Simon77Xx?tab=repositories)
+## 📊 GitHub 语言统计
+
+![公开项目中各语言的代码占比](./languages.svg)
+
+<sub>按公开项目的代码字节数统计，不含主页仓库 · 2026 年 12 月</sub>
