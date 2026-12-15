@@ -5,7 +5,9 @@
 我在重庆大学读书，平时用 Python 做深度学习实验，课余也写点小工具和小游戏。
 
 - 最近在做 [Muse Hand](https://github.com/Simon77Xx/Muse-Hand)，一个 Android 手机助手。
-- 如果你也想试试 iOS 或鸿蒙适配，欢迎来 [Issues](https://github.com/Simon77Xx/Muse-Hand/issues) 聊聊。
+- 欢迎一起做项目，尤其是 Muse Hand 的 iOS 和鸿蒙适配。
+- 联系我：[![Gmail](./gmail.svg)](mailto:simonxxcarl@gmail.com) [![Outlook](./outlook.svg)](mailto:simonxxcarl@outlook.com) ![QQ](./qq.svg) `2657016641`
+- 欢迎 Fork，也可以提 Issue 或直接发 PR。🤝
 
 ## 👨‍💻 最近的项目
 
@@ -19,10 +21,16 @@
 
 ## 🛠️ 语言和工具
 
-[![Python、TypeScript、Kotlin、React、Next.js、Tailwind CSS、Vite、Electron、FastAPI、LaTeX、Git、GitHub](https://skillicons.dev/icons?i=py,ts,kotlin,react,nextjs,tailwind,vite,electron,fastapi,latex,git,github&perline=6)](https://github.com/tandpfun/skill-icons)
+[![Python、JavaScript、TypeScript、Kotlin、Java、C、C++、C#、MySQL、Markdown、React、Next.js、Tailwind CSS、Vite、Electron、FastAPI、Docker、Git、GitHub、VS Code、LaTeX](https://skillicons.dev/icons?i=py,js,ts,kotlin,java,c,cpp,cs,mysql,md,react,nextjs,tailwind,vite,electron,fastapi,docker,git,github,vscode,latex&perline=7)](https://github.com/tandpfun/skill-icons)
+
+数据库：`SQL` · `MySQL`
 
 ## 📊 GitHub 语言统计
 
 ![公开项目中各语言的代码占比](./languages.svg)
 
 <sub>按公开项目的代码字节数统计，不含主页仓库 · 2026 年 12 月</sub>
+
+<h2 align="center">活动图</h2>
+
+[![Jiaxu 最近 31 天的 GitHub 贡献](https://gitshine.com/graph?username=Simon77Xx&bg_color=080808&color=ffdf00&line=ffdf00&point=ef2344&area=false&hide_border=true&grid_color=493f08&radius=8)](https://github.com/Simon77Xx?tab=overview)
